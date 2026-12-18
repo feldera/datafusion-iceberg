@@ -39,8 +39,8 @@ datafusion-cli = "56.0.0"
 iceberg-datafusion = { path = "crates/datafusion" }
 iceberg-datafusion-test-tools = { path = "crates/test-tools" }
 datafusion-sqllogictest = "56.0.0"
-iceberg = { git = "https://github.com/feldera/iceberg-rust", rev = "5632df10058c2b092a3210daf8f7dc94adff5981" }
-iceberg-catalog-rest = { git = "https://github.com/feldera/iceberg-rust", rev = "5632df10058c2b092a3210daf8f7dc94adff5981" }
+iceberg = { git = "https://github.com/feldera/iceberg-rust", rev = "c2917d3b14db5207a68f33473216918875b7c797" }
+iceberg-catalog-rest = { git = "https://github.com/feldera/iceberg-rust", rev = "c2917d3b14db5207a68f33473216918875b7c797" }
 tokio = { version = "1.47", default-features = false, features = ["sync", "rt-multi-thread"] }
 toml = "1.1"
 tracing = "0.1.41"
